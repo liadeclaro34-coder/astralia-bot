@@ -95,4 +95,4 @@ client.on("interactionCreate", async (interaction) => {
 });
 
 
-client.login("MTM2MTE2Njk5ODcyNTMyODkyNg.GhQql6.-VBNk-pBGJk3nyOC7iEYACzfSfAgQuk7KZoAFI");
+const TOKEN = process.env.TOKEN;
